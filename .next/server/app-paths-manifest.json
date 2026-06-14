@@ -1,0 +1,5 @@
+{
+  "/page": "app/page.js",
+  "/matchdaysec/page": "app/matchdaysec/page.js",
+  "/domain-watch/page": "app/domain-watch/page.js"
+}
