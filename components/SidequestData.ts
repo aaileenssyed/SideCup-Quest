@@ -21,7 +21,7 @@ export const sidequests: Sidequest[] = [
     signal: "SOC/NOC",
     demonstrates: ["Alert triage", "Incident response", "Service-impact thinking", "Stakeholder communication"],
     plannedFeatures: ["Operations dashboard", "Alert queue", "Incident decision path", "Guided analyst feedback"],
-    labUrl: "",
+    labUrl: "https://matchday-sec.vercel.app/",
   },
   {
     slug: "stadiumnet",
